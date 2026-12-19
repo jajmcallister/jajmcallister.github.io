@@ -1,0 +1,1824 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <meta name="description" content="Postdoctoral researcher at Trinity College Dublin and Oxford University" />
+
+  <meta name="theme-color" content="#FFFFFF" />
+
+  <meta name="keywords" content="Mathematics Applied Maths Neuroscience Computational Theoretical Trinity TCD Ulster Oxford University College Dublin Ireland Recurrent Neural Networks" />
+
+  <title>James McAllister</title>
+
+  <link rel="icon" type="image/x-icon" href="images/faviconnetwork.png">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400&display=swap" rel="stylesheet">
+
+
+  <!-- Google Tag Manager -->
+
+  <script>
+    (function(w,d,s,l,i){
+      w[l]=w[l]||[];
+      w[l].push({
+        'gtm.start': new Date().getTime(),
+        event:'gtm.js'
+      });
+      var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),
+      dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;
+      j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+      f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WC8LNZNK');
+  </script>
+
+  <!-- End Google Tag Manager -->
+
+
+  <!-- Google tag (gtag.js) -->
+
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-T94PEDSLPJ"></script>
+
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-T94PEDSLPJ');
+  </script>
+
+
+  <style>
+
+    /* =========================================================
+       THEME VARIABLES
+       ========================================================= */
+
+    :root {
+      --bg: #ffffff;
+      --text: #111111;
+      --heading: #111111;
+      --secondary-text: #444444;
+      --tertiary-text: #666666;
+
+      --link: #0066cc;
+
+      --border: #dddddd;
+      --tab-border: #cccccc;
+
+      --panel: #fafafa;
+
+      --button: #f5f5f5;
+      --button-text: #444444;
+      --button-hover: #f9f9f9;
+
+      --mesh-opacity: 0.5;
+
+      color-scheme: light;
+    }
+
+
+    /* =========================================================
+       DARK THEME
+       ========================================================= */
+
+    html.dark-mode {
+      --bg: #121212;
+      --text: #eeeeee;
+      --heading: #f1f1f1;
+      --secondary-text: #bbbbbb;
+      --tertiary-text: #999999;
+
+      --link: #7db7ff;
+
+      --border: #3a3a3a;
+      --tab-border: #444444;
+
+      --panel: #1b1b1b;
+
+      --button: #202020;
+      --button-text: #cccccc;
+      --button-hover: #2a2a2a;
+
+      --mesh-opacity: 0.35;
+
+      color-scheme: dark;
+    }
+
+
+    /* =========================================================
+       PAGE BACKGROUND AND GENERAL LAYOUT
+       ========================================================= */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      background-color: var(--bg);
+      min-height: 100%;
+      transition: background-color 0.25s ease;
+    }
+
+    body {
+      font-family: "Inter", "IBM Plex Sans", sans-serif;
+      font-weight: 300;
+      letter-spacing: 0.2px;
+
+      margin: 10px auto;
+
+      width: calc(100% - 32px);
+      max-width: 900px;
+
+      color: var(--text);
+      background-color: var(--bg);
+
+      line-height: 1.7;
+
+      position: relative;
+      z-index: 1;
+
+      transition:
+        background-color 0.25s ease,
+        color 0.25s ease;
+    }
+
+
+    /* =========================================================
+       HEADINGS
+       ========================================================= */
+
+    h1, h2, h3 {
+      font-weight: 400;
+      letter-spacing: 1px;
+      color: var(--heading);
+    }
+
+    h1 {
+      font-size: 28px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: var(--secondary-text);
+    }
+
+    h3 {
+      font-size: 15px;
+      text-transform: uppercase;
+      color: var(--tertiary-text);
+    }
+
+    h4 {
+      font-size: 12px;
+      text-transform: uppercase;
+      color: var(--tertiary-text);
+    }
+
+
+    /* =========================================================
+       HEADER
+       ========================================================= */
+
+    .header-box {
+      border: 1px solid var(--border);
+      padding: 10px 25px;
+      margin-bottom: 30px;
+      margin-top: 5px;
+      border-radius: 6px;
+      background: var(--panel);
+
+      transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .header-text {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .header-logos {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-end;
+      flex-shrink: 0;
+    }
+
+    .header-logos img {
+      height: 75px;
+      width: auto;
+    }
+
+
+    /* =========================================================
+       IMAGES
+       ========================================================= */
+
+    img {
+      max-width: 100%;
+    }
+
+    img.two {
+      width: 40%;
+      height: auto;
+      float: right;
+      margin-left: 20px;
+      margin-bottom: 10px;
+      border-radius: 6px;
+    }
+
+    #campanile {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    #campanile img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 6px;
+    }
+
+
+    /* =========================================================
+       TEXT / LINKS
+       ========================================================= */
+
+    .text-container {
+      width: 100%;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: none;
+      overflow-wrap: anywhere;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .secondary-link {
+      color: var(--secondary-text);
+    }
+
+
+    /* =========================================================
+       BUTTON GROUP
+       ========================================================= */
+
+    .button-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+      clear: both;
+    }
+
+    .button-group a {
+      padding: 6px 10px;
+
+      background-color: var(--button);
+
+      border: 1px solid var(--border);
+      border-radius: 3px;
+
+      font-size: 12px;
+      color: var(--button-text);
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+
+      transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease,
+        color 0.25s ease;
+    }
+
+    .button-group a:hover {
+      border-color: var(--text);
+      color: var(--text);
+      text-decoration: none;
+    }
+
+
+    /* =========================================================
+       MISC
+       ========================================================= */
+
+    ul {
+      padding-left: 1.2em;
+    }
+
+    hr {
+      margin: 40px 0 20px;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 3px;
+    }
+
+
+    /* =========================================================
+       TABS
+       ========================================================= */
+
+    .tab-buttons {
+      display: flex;
+      gap: 5px;
+
+      margin-bottom: -1px;
+
+      border-bottom: 1px solid var(--tab-border);
+    }
+
+    .tab-buttons button {
+      padding: 8px 16px;
+
+      border: 1px solid transparent;
+
+      background: transparent;
+
+      cursor: pointer;
+
+      font-size: 14px;
+      color: var(--secondary-text);
+
+      border-radius: 4px 4px 0 0;
+
+      transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+    }
+
+    .tab-buttons button:hover {
+      background-color: var(--button-hover);
+      color: var(--text);
+    }
+
+    .tab-buttons button.active {
+      background: var(--bg);
+      color: var(--text);
+
+      font-weight: bold;
+
+      border-top: 1px solid var(--tab-border);
+      border-left: 1px solid var(--tab-border);
+      border-right: 1px solid var(--tab-border);
+
+      border-bottom: 1px solid var(--bg);
+
+      position: relative;
+      z-index: 1;
+    }
+
+    .tab-content {
+      display: none;
+
+      background-color: var(--panel);
+
+      padding: 20px;
+
+      border: 1px solid var(--tab-border);
+
+      border-radius: 0 6px 6px 6px;
+
+      overflow-wrap: anywhere;
+
+      transition:
+        background-color 0.25s ease,
+        border-color 0.25s ease;
+    }
+
+    .tab-content.active {
+      display: flow-root;
+    }
+
+
+    /* =========================================================
+       DARK MODE BUTTON
+       ========================================================= */
+
+    #theme-toggle {
+      margin-left: auto;
+
+      padding: 8px 12px;
+
+      border: 1px solid transparent;
+      border-radius: 4px 4px 0 0;
+
+      background: transparent;
+      color: var(--secondary-text);
+
+      cursor: pointer;
+
+      font-size: 15px;
+      line-height: 1;
+
+      transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+    }
+
+    #theme-toggle:hover {
+      background-color: var(--button-hover);
+      color: var(--text);
+    }
+
+
+    /* =========================================================
+       ANIMATED MESH
+       ========================================================= */
+
+    #mesh {
+      position: fixed;
+
+      top: 0;
+      left: 0;
+
+      width: 100%;
+      height: 100%;
+
+      z-index: -1;
+
+      pointer-events: none;
+
+      opacity: var(--mesh-opacity);
+
+      transition: opacity 0.25s ease;
+    }
+
+
+    /* =========================================================
+       TABLETS AND SMALL LAPTOPS
+       ========================================================= */
+
+    @media screen and (max-width: 800px) {
+
+      .tab-buttons button {
+        padding: 8px 10px;
+      }
+
+      .header-box {
+        padding: 10px 20px;
+      }
+
+      .header-logos img {
+        height: 65px;
+      }
+
+      h1 {
+        font-size: 25px;
+      }
+
+    }
+
+
+    /* =========================================================
+       MOBILE DEVICES
+       ========================================================= */
+
+    @media screen and (max-width: 600px) {
+
+      body {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+        font-size: 16px;
+        line-height: 1.65;
+        letter-spacing: 0.1px;
+      }
+
+
+      /* HEADER */
+
+      .header-box {
+        padding: 16px;
+        margin-top: 0;
+        margin-bottom: 20px;
+      }
+
+      .header-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+      }
+
+      .header-text {
+        width: 100%;
+      }
+
+      h1 {
+        font-size: 24px;
+        line-height: 1.4;
+        margin: 5px 0 10px;
+      }
+
+      .title-comma {
+        display: none;
+      }
+
+      .job-title {
+        display: block;
+        font-size: 16px;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        margin-top: 4px;
+        color: var(--secondary-text);
+      }
+
+      h2 {
+        font-size: 15px;
+        line-height: 1.5;
+        letter-spacing: 0.3px;
+        margin: 12px 0;
+      }
+
+      h4 {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        line-height: 1.6;
+      }
+
+      .header-text h4 {
+        margin-bottom: 4px;
+      }
+
+      .header-logos {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+      }
+
+      .header-logos img {
+        height: 50px;
+        width: auto;
+        max-width: 40%;
+        object-fit: contain;
+      }
+
+
+      /* NAVIGATION */
+
+      .tab-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+
+        border-bottom: none;
+        margin-bottom: 10px;
+      }
+
+      .tab-buttons button {
+        padding: 10px 6px;
+        min-height: 44px;
+
+        font-size: 13px;
+
+        border: 1px solid var(--border);
+        border-radius: 4px;
+
+        background: var(--panel);
+      }
+
+      .tab-buttons button.active {
+        border: 1px solid var(--secondary-text);
+        background: var(--button);
+      }
+
+      #theme-toggle {
+        grid-column: 1 / -1;
+
+        margin-left: 0;
+        min-height: 44px;
+
+        border: 1px solid var(--border);
+        border-radius: 4px;
+
+        background: var(--panel);
+
+        font-size: 13px;
+      }
+
+
+      /* CONTENT */
+
+      .tab-content {
+        padding: 15px;
+        border-radius: 6px;
+      }
+
+      .tab-content p:first-child {
+        margin-top: 0;
+      }
+
+      .tab-content li {
+        margin-bottom: 12px;
+      }
+
+      .tab-content small {
+        font-size: 0.9em;
+      }
+
+      ul {
+        padding-left: 1.1em;
+      }
+
+
+      /* IMAGES */
+
+      img.two {
+        float: none;
+        display: block;
+
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+
+        margin: 10px auto 20px;
+      }
+
+      #campanile img {
+        max-width: 100%;
+        margin: 0 auto;
+      }
+
+
+      /* CONTACT AND INTEREST BUTTONS */
+
+      .button-group {
+        display: flex;
+        flex-wrap: wrap;
+
+        gap: 8px;
+        margin-top: 20px;
+      }
+
+      .button-group a {
+        flex: 1 1 120px;
+
+        min-height: 44px;
+        font-size: 12px;
+        padding: 8px;
+      }
+
+
+      /* BACKGROUND */
+
+      #mesh {
+        opacity: calc(var(--mesh-opacity) * 0.6);
+      }
+
+    }
+
+
+    /* =========================================================
+       REDUCED MOTION ACCESSIBILITY
+       ========================================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+      }
+
+      #mesh {
+        display: none;
+      }
+
+    }
+
+
+  </style>
+
+</head>
+
+
+<body>
+
+  <canvas id="mesh" aria-hidden="true"></canvas>
+
+
+  <!-- Google Tag Manager (noscript) -->
+
+  <noscript>
+    <iframe
+      src="https://www.googletagmanager.com/ns.html?id=GTM-WC8LNZNK"
+      height="0"
+      width="0"
+      style="display:none;visibility:hidden">
+    </iframe>
+  </noscript>
+
+  <!-- End Google Tag Manager (noscript) -->
+
+
+  <!-- =======================================================
+       HEADER
+       ======================================================= -->
+
+  <div class="header-box header-flex">
+
+    <div class="header-text">
+
+      <h1>
+        <b>James McAllister</b><span class="title-comma">, </span><span class="job-title">Postdoctoral Researcher</span>
+      </h1>
+
+      <h2>
+        <b><i>Trinity College Dublin & Oxford University</i></b>
+      </h2>
+
+      <h4>
+        Theoretical Neuroscience, Applied Mathematics, Machine Learning
+      </h4>
+
+    </div>
+
+
+    <div class="header-logos">
+
+      <img
+        src="images/tcdlogo.png"
+        alt="Trinity logo">
+
+      <img
+        src="images/oxfordlogo.png"
+        alt="Oxford logo">
+
+    </div>
+
+  </div>
+
+
+  <!-- =======================================================
+       NAVIGATION
+       ======================================================= -->
+
+  <div class="tab-buttons">
+
+    <button
+      class="tab-btn"
+      aria-controls="about"
+      aria-expanded="false"
+      onclick="openTab(event, 'about')">
+      About Me
+    </button>
+
+    <button
+      class="tab-btn"
+      aria-controls="research"
+      aria-expanded="false"
+      onclick="openTab(event, 'research')">
+      Research
+    </button>
+
+    <button
+      class="tab-btn"
+      aria-controls="talks"
+      aria-expanded="false"
+      onclick="openTab(event, 'talks')">
+      Talks & Outreach
+    </button>
+
+    <button
+      class="tab-btn"
+      aria-controls="teaching"
+      aria-expanded="false"
+      onclick="openTab(event, 'teaching')">
+      Teaching
+    </button>
+
+    <button
+      id="theme-toggle"
+      aria-label="Switch to dark mode"
+      title="Switch to dark mode">
+      Switch ☾
+    </button>
+
+  </div>
+
+
+  <!-- =======================================================
+       ABOUT ME
+       ======================================================= -->
+
+  <div id="about" class="tab-content">
+
+    <img
+      class="two"
+      src="images/20181106124252_IMG_1100__01.jpg"
+      alt="Photo of James McAllister">
+
+
+    I am a postdoctoral researcher in theoretical and computational neuroscience in Trinity College Dublin and Oxford University with Dr
+    <a
+      href="https://canngroup.github.io/cann-website/"
+      class="secondary-link">
+      Seán Froudist-Walsh.
+    </a>
+
+    <br><br>
+
+
+    I completed my PhD under the supervision of Dr
+    <a
+      href="https://odonnellgroup.github.io/"
+      class="secondary-link">
+      Cian O'Donnell,
+    </a>
+    in the <i>Intelligent Systems Research Centre,</i> Ulster University,
+    and was visiting PhD Researcher at the University of Bristol, under Dr
+    <a
+      href="https://conorhoughton.github.io/"
+      class="secondary-link">
+      Conor Houghton
+    </a>
+    (School of Engineering Mathematics and Technology).
+
+
+    <br>
+
+
+    I studied Mathematics (MA Dubl) as a
+    <a
+      href="https://www.thenaughtonfoundation.com/scholars/2014"
+      class="secondary-link">
+      Naughton Scholar
+    </a>
+    at Trinity College Dublin, and obtained a PGCE (Mathematics) and MRes from Queen's University Belfast.
+
+
+    <br>
+
+
+    <img
+      class="two"
+      src="images/tcd_oxford.png"
+      alt="Photos of Trinity College Dublin and Oxford University"
+      loading="lazy">
+
+
+    <br>
+
+
+    I am an active member of the <i>Institute of Mathematics & its Applications</i> (IMA) as Treasurer of the
+    <a
+      href="https://ima.org.uk/community/branches/irish.html"
+      class="secondary-link">
+      Irish branch,
+    </a>
+    and a member of the <i>Society for Industrial & Applied Mathematics</i> (SIAM), and <i>Neuroscience Ireland</i> (NSI).
+
+
+    <!-- BUTTONS -->
+
+    <div class="button-group">
+
+      <a href="mailto:jamcalli@tcd.ie">
+        Email
+      </a>
+
+      <a href="https://www.linkedin.com/in/james-mcallister-80a5bb136/">
+        LinkedIn Profile
+      </a>
+
+      <a href="docs/CV.pdf">
+        Curriculum Vitae
+      </a>
+
+      <a href="coffee.html">
+        Coffee Interests
+      </a>
+
+      <a href="pizza_chaos_cutter.html">
+        Pizza Chaos Cutter
+      </a>
+
+    </div>
+
+  </div>
+
+
+  <!-- =======================================================
+       RESEARCH
+       ======================================================= -->
+
+  <div id="research" class="tab-content">
+
+    <p>
+
+      I am broadly interested in recurrent neural networks (RNNs) and neural dynamics. I study their mathematical foundations, theoretical properties, and use as models of neural circuits in the brain. I approach these questions using tools from dynamical systems theory, complex systems theory, topology, and machine learning.
+
+      <br><br>
+
+      In my current postdoctoral research, I study how recurrent networks in the prefrontal cortex across species support sequence working memory and planning, with a particular focus on the neural mechanisms underlying hierarchical and abstract cognition. This relates to the question of how changing the prefrontal cortex enables higher and more complex cognitive capacity.
+
+      <br><br>
+
+      During my PhD, I studied a particular class of RNNs known as reservoirs or Echo State Networks, investigating how their structure and dynamics shape their computational capabilities. I am also interested in mathematical modelling and analysis of synaptic, neuronal, and network dynamics, particularly in the context of development, maturation, and computation.
+
+    </p>
+
+
+    <h4><u>Publications:</u></h4>
+
+    <ul>
+
+      <li>
+        <strong>PhD Thesis:</strong>
+        <i>
+          "Exploring Structure, Dynamics, and Computation in Biologically-inspired Recurrent Neural Networks",
+        </i>
+        2026,
+        <a href="docs/2026McAllisterJPhD.pdf">
+          available here
+        </a>
+      </li>
+
+      <br>
+
+      <li>
+        <strong>J McAllister</strong> & C O'Donnell,
+        <i>
+          "Geometry of recurrent neural network dynamics for sequence working memory, signal discrimination, and response suppression",
+        </i>
+        2026 (in preparation)
+      </li>
+
+
+      <li>
+        <strong>J McAllister</strong>, CJ Houghton, J Wade, C O'Donnell,
+        <i>
+          "Non-random brain wiring enables efficient and robust neural network function under high sparsity",
+        </i>
+        2026, bioRxiv,
+        <a href="https://doi.org/10.64898/2026.03.30.715411">
+          https://doi.org/10.64898/2026.03.30.715411
+        </a>
+      </li>
+
+
+      <li>
+        L Discepolo, <strong>J McAllister</strong>, R Russell, S Apilado,
+        G Margetts-Smith, D Franchini, SG Grant, C O'Donnell,
+        MC Ashby, P Anastasiades
+        <i>
+          "Region- and layer-specific glutamatergic synapse development in the nascent cortical hierarchy",
+        </i>
+        2026, Journal of Neuroscience,
+        <a href="https://doi.org/10.1523/JNEUROSCI.0293-26.2026">
+          https://doi.org/10.1523/JNEUROSCI.0293-26.2026
+        </a>
+      </li>
+
+
+      <li>
+        <strong>J McAllister</strong>, J Wade, CJ Houghton, C O'Donnell,
+        <i>
+          "Topological and simplicial features of reservoir computing networks",
+        </i>
+        2024, UKCI,
+        <a href="https://link.springer.com/chapter/10.1007/978-3-031-78857-4_5">
+          https://link.springer.com/chapter/10.1007/978-3-031-78857-4_5
+        </a>
+      </li>
+
+
+      <li>
+        I Cantley, <strong>J McAllister</strong>
+        <i>
+          "Insights from a multilevel analysis of high-stakes examination results in mathematics",
+        </i>
+        2021,
+        <a href="https://link.springer.com/article/10.1007/s11199-021-01234-5">
+          https://link.springer.com/article/10.1007/s11199-021-01234-5
+        </a>
+      </li>
+
+    </ul>
+
+
+    <h4><u>Other work:</u></h4>
+
+    <ul>
+
+      <li>
+        <small>
+          <b>poster</b> –
+          <i>
+            "Exact Dynamics of Linear Recurrent Neural Networks in Cognitive Tasks",
+          </i>
+          AREADNE June 2026, Milos, Greece
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>project</b> –
+          Heterosynaptic plasticity as a mechanism for statistical generalisation of Hebbian learning,
+          2024-2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>poster</b> –
+          <i>
+            "Sparsity and efficiency in connectome-based echo state networks",
+          </i>
+          UKNC July 2025, Imperial College London
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>poster</b> –
+          <i>
+            "Structure-function relationships in connectome echo state networks",
+          </i>
+          CoSyNe, Mar 2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>poster</b> –
+          <i>
+            "Random and biological network connectivity for reservoir computing",
+          </i>
+          UKNC July 2024
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>poster</b> –
+          <i>
+            "Heterosynaptic plasticity rules induce small-world network topologies",
+          </i>
+          ICMNS June 2024
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>project</b> –
+          The capacity and accuracy of a triple well Hopfield model,
+          ISRC-CN3 School Project, Oct 2023
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>project</b> –
+          Short term plasticity in a discrete attractor model of decision making,
+          Neuromatch Academy Project, July 2023
+        </small>
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <!-- =======================================================
+       TALKS & OUTREACH
+       ======================================================= -->
+
+  <div id="talks" class="tab-content">
+
+    <h4><u>Talks:</u></h4>
+
+    <ul>
+
+      <li>
+        <small>
+          <b>
+            Talk, <a href="https://canngroup.github.io/cann-website/ddm.html">Dublin Decision Making meeting,</a>
+          </b>
+          Trinity College Dublin, December 2026
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            Lightning Talk, <a href="https://john-s-butler-dit.github.io/all-island-compneuro-symposium/">All-Ireland Computational Neuroscience Symposium,</a>
+          </b>
+          TU Dublin, August 2026
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>University of Oxford,</b>
+          Centre For Integrative Neuroimaging, July 2026
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            <a href="https://www.ulster.ac.uk/festival-of-phd-research">
+              Festival of Research,
+            </a>
+          </b>
+          Ulster University, June 2026
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            Lightning Talk, All-Ireland Computational Neuroscience Symposium,
+          </b>
+          Queen's University Belfast, December 2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            <a href="https://www.ni-hpc.ac.uk/NI-HPCUserConference/2025/">
+              NI High Performance Computing Conference,
+            </a>
+          </b>
+          November 2025, Queen's University Belfast
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            <a href="https://florian.rossmannek.com/EMPOWER_GOAL.html">
+              Dynamical Systems and Neuroscience,
+            </a>
+          </b>
+          October 2025, Mathematical Sciences, Nanyang Technological University
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            <a href="https://heilbronn.ac.uk/2025/05/14/recent-trends-in-rough-analysis-and-dynamical-systems-theory-and-practice/">
+              Recent Trends in Rough Analysis,
+            </a>
+          </b>
+          July 2025, Heilbronn Institute for Mathematical Research,
+          the Applied Probability Trust, the Isaac Newton Institute Network on
+          "Mathematical Data Science for Materials Science”, and Univ. of Liverpool
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>Ignite Talk,</b>
+          Intelligent Systems Research Centre, June 2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            University of Cambridge,
+            <a href="https://talks.cam.ac.uk/talk/index/232441">
+              Computational and Biological Learning Lab (CBL),
+            </a>
+          </b>
+          May 2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>COIN Club Presentation,</b>
+          February 2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            <a href="https://computing.ulster.ac.uk/ZhengLab/UKCI2024/programme.html">
+              UK Computational Intelligence,
+            </a>
+          </b>
+          September 2024, Belfast
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            <a href="https://isrc-seminars.github.io/2023_24_seminars.html">
+              Seminar,
+            </a>
+          </b>
+          May 2024, Intelligent Systems Research Centre
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>COIN Club Presentation,</b>
+          May 2024
+        </small>
+      </li>
+
+    </ul>
+
+
+    <h4><u>Outreach:</u></h4>
+
+    <ul>
+
+      <li>
+        <small>
+          <b>Royal Irish Academy & Institute of Mathematics and Applications,</b>
+          IMA Presidential Address and Panel, December 2026,
+          <a href="https://ima.org.uk/events/ems-event-calendar/ima-presidential-address-tour-2026-ireland2.html">
+            link
+          </a>
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>Institute of Mathematics and Applications,</b>
+          International Day for Women in Mathematics, May 2026,
+          <a href="docs/women_maths_26.png">
+            link
+          </a>
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>NI Maths Fest,</b>
+          Foyle Arena, January 2026
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>Intelligent Systems Research Centre Open Nights,</b>
+          2023-2025
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>
+            British Society for Research into Learning Mathematics Conference,
+          </b>
+          Queen's University Belfast, Volunteer, November 2019
+        </small>
+      </li>
+
+
+      <li>
+        <small>
+          <b>Assistant,</b>
+          Trinity College Dublin, School of Mathematics, Open Days, 2014-2018
+        </small>
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <!-- =======================================================
+       TEACHING
+       ======================================================= -->
+
+  <div id="teaching" class="tab-content">
+
+    I am Associate Fellow of the Higher Education Academy (AFHEA).
+
+    <br>
+
+    I have significant experience in teaching, lecturing, and leading tutorials.
+
+
+    <p>This year:</p>
+
+    <ul>
+
+      <li>
+        <b>CSU12002</b> - Mathematics II, see
+        <a href="https://teaching.scss.tcd.ie/module/csu12002-mathematics-ii/">
+          this page
+        </a>
+      </li>
+
+    </ul>
+
+
+    <p>Past teaching:</p>
+
+    <ul>
+
+      <li>
+        <b>COM121</b> - Mathematics for Computer Science
+      </li>
+
+      <li>
+        <b>EEE107</b> - Mathematics for Engineering 1
+      </li>
+
+      <li>
+        <b>COM736</b> - Data Validation and Visualisation
+      </li>
+
+      <li>
+        <b>COM328</b> - Algorithms and Data Structures
+      </li>
+
+    </ul>
+
+  </div>
+
+
+  <!-- =======================================================
+       DEFAULT LANDING IMAGE
+       ======================================================= -->
+
+  <div id="campanile">
+
+    <img
+      src="images/tcd_bg.jpeg"
+      alt="Trinity College Campanile">
+
+  </div>
+
+
+  <!-- =======================================================
+       JAVASCRIPT
+       ======================================================= -->
+
+  <script>
+
+
+    /* =======================================================
+       TABS
+       ======================================================= */
+
+    function openTab(evt, tabId) {
+
+      const tab = document.getElementById(tabId);
+
+      const isActive = tab.classList.contains("active");
+
+
+      // Close all tabs
+
+      document
+        .querySelectorAll(".tab-content")
+        .forEach(t => {
+          t.classList.remove("active");
+        });
+
+
+      document
+        .querySelectorAll(".tab-btn")
+        .forEach(btn => {
+          btn.classList.remove("active");
+          btn.setAttribute("aria-expanded", "false");
+        });
+
+
+      // If it was NOT active, open it
+
+      if (!isActive) {
+
+        tab.classList.add("active");
+
+        evt.currentTarget.classList.add("active");
+
+        evt.currentTarget.setAttribute("aria-expanded", "true");
+
+      }
+
+
+      // Hide the campanile while any tab is open
+
+      const anyOpen =
+        document.querySelector(".tab-content.active") !== null;
+
+      document.getElementById("campanile").style.display =
+        anyOpen ? "none" : "block";
+
+    }
+
+
+    /* =======================================================
+       DARK MODE
+       ======================================================= */
+
+    const themeToggle =
+      document.getElementById("theme-toggle");
+
+    const html =
+      document.documentElement;
+
+
+    function setTheme(dark) {
+
+      html.classList.toggle("dark-mode", dark);
+
+
+      // Update the button text
+
+      themeToggle.textContent =
+        dark ? "Switch ☀" : "Switch ☾";
+
+
+      themeToggle.setAttribute(
+        "aria-label",
+        dark
+          ? "Switch to light mode"
+          : "Switch to dark mode"
+      );
+
+
+      themeToggle.setAttribute(
+        "title",
+        dark
+          ? "Switch to light mode"
+          : "Switch to dark mode"
+      );
+
+
+      // Remember the user's preference
+
+      try {
+
+        localStorage.setItem(
+          "darkMode",
+          dark ? "true" : "false"
+        );
+
+      } catch (error) {
+
+        // Theme switching still works if storage is unavailable.
+
+      }
+
+
+      // Update the mobile browser theme colour
+
+      document
+        .querySelector('meta[name="theme-color"]')
+        .setAttribute(
+          "content",
+          dark ? "#121212" : "#FFFFFF"
+        );
+
+    }
+
+
+    // Load saved preference
+
+    let savedTheme = null;
+
+    try {
+
+      savedTheme = localStorage.getItem("darkMode");
+
+    } catch (error) {
+
+      // Use light mode if storage is unavailable.
+
+    }
+
+
+    if (savedTheme === "true") {
+
+      setTheme(true);
+
+    } else {
+
+      setTheme(false);
+
+    }
+
+
+    // Toggle when clicked
+
+    themeToggle.addEventListener(
+      "click",
+      () => {
+
+        const isDark =
+          html.classList.contains("dark-mode");
+
+        setTheme(!isDark);
+
+      }
+    );
+
+
+    /* =======================================================
+       ANIMATED MESH BACKGROUND
+       ======================================================= */
+
+    const canvas =
+      document.getElementById("mesh");
+
+    const ctx =
+      canvas.getContext("2d");
+
+    const reducedMotion =
+      window.matchMedia("(prefers-reduced-motion: reduce)");
+
+    let w, h, points;
+
+    let animationId = null;
+
+
+    function resize() {
+
+      w = window.innerWidth;
+
+      h = window.innerHeight;
+
+
+      // Account for high-resolution phone and Retina displays.
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = Math.round(w * dpr);
+
+      canvas.height = Math.round(h * dpr);
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+
+      // Fewer nodes on mobile to reduce computational cost.
+
+      const numberOfPoints =
+        w <= 600 ? 35 : 80;
+
+
+      points =
+        Array.from(
+          { length: numberOfPoints },
+          () => ({
+
+            x: Math.random() * w,
+            y: Math.random() * h,
+
+            vx:
+              (Math.random() - 0.5) * 0.2,
+
+            vy:
+              (Math.random() - 0.5) * 0.2
+
+          })
+        );
+
+    }
+
+
+    window.addEventListener(
+      "resize",
+      resize
+    );
+
+
+    resize();
+
+
+    function step() {
+
+      ctx.clearRect(
+        0,
+        0,
+        w,
+        h
+      );
+
+
+      // Move points
+
+      points.forEach(p => {
+
+        p.x += p.vx;
+        p.y += p.vy;
+
+
+        if (p.x < 0 || p.x > w) {
+
+          p.vx *= -1;
+
+          p.x = Math.max(0, Math.min(w, p.x));
+
+        }
+
+
+        if (p.y < 0 || p.y > h) {
+
+          p.vy *= -1;
+
+          p.y = Math.max(0, Math.min(h, p.y));
+
+        }
+
+      });
+
+
+      // Set the edge colour once per frame
+
+      ctx.strokeStyle =
+        html.classList.contains("dark-mode")
+          ? "rgba(255,255,255,0.4)"
+          : "rgba(0,0,0,0.15)";
+
+
+      // Draw edges
+
+      const connectionDistance = 120;
+
+      const distanceSquared =
+        connectionDistance * connectionDistance;
+
+
+      ctx.beginPath();
+
+
+      for (let i = 0; i < points.length; i++) {
+
+        for (let j = i + 1; j < points.length; j++) {
+
+          const dx =
+            points[i].x - points[j].x;
+
+          const dy =
+            points[i].y - points[j].y;
+
+
+          // Avoid calculating unnecessary square roots.
+
+          if (dx * dx + dy * dy < distanceSquared) {
+
+            ctx.moveTo(
+              points[i].x,
+              points[i].y
+            );
+
+            ctx.lineTo(
+              points[j].x,
+              points[j].y
+            );
+
+          }
+
+        }
+
+      }
+
+
+      ctx.stroke();
+
+
+      animationId = requestAnimationFrame(step);
+
+    }
+
+
+    /* =======================================================
+       ANIMATION PERFORMANCE AND ACCESSIBILITY
+       ======================================================= */
+
+    function startAnimation() {
+
+      if (
+        animationId === null &&
+        !reducedMotion.matches &&
+        !document.hidden
+      ) {
+
+        animationId = requestAnimationFrame(step);
+
+      }
+
+    }
+
+
+    function stopAnimation() {
+
+      if (animationId !== null) {
+
+        cancelAnimationFrame(animationId);
+
+        animationId = null;
+
+      }
+
+    }
+
+
+    // Pause the animation when the browser tab is hidden.
+
+    document.addEventListener(
+      "visibilitychange",
+      () => {
+
+        if (document.hidden) {
+
+          stopAnimation();
+
+        } else {
+
+          startAnimation();
+
+        }
+
+      }
+    );
+
+
+    // Respect the user's reduced-motion preference.
+
+    reducedMotion.addEventListener(
+      "change",
+      () => {
+
+        if (reducedMotion.matches) {
+
+          stopAnimation();
+
+          ctx.clearRect(0, 0, w, h);
+
+        } else {
+
+          startAnimation();
+
+        }
+
+      }
+    );
+
+
+    startAnimation();
+
+
+  </script>
+
+</body>
+
+</html>
