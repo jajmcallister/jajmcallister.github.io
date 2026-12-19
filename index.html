@@ -1,25 +1,50 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400&display=swap" rel="stylesheet">
 
   <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
   <meta name="description" content="Postdoctoral researcher at Trinity College Dublin and Oxford University" />
+
   <meta name="theme-color" content="#FFFFFF" />
-  <meta name="keywords" content="Mathematics Applied Maths Neuroscience Computational Theoretical Trinity TCD Ulster Oxford University College Dublin Ireland Recurrent Neural Networks"/>
+
+  <meta name="keywords" content="Mathematics Applied Maths Neuroscience Computational Theoretical Trinity TCD Ulster Oxford University College Dublin Ireland Recurrent Neural Networks" />
+
   <title>James McAllister</title>
+
   <link rel="icon" type="image/x-icon" href="images/faviconnetwork.png">
 
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=IBM+Plex+Sans:wght@300;400&display=swap" rel="stylesheet">
+
+
   <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-WC8LNZNK');</script>
+
+  <script>
+    (function(w,d,s,l,i){
+      w[l]=w[l]||[];
+      w[l].push({
+        'gtm.start': new Date().getTime(),
+        event:'gtm.js'
+      });
+      var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),
+      dl=l!='dataLayer'?'&l='+l:'';
+      j.async=true;
+      j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;
+      f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-WC8LNZNK');
+  </script>
+
   <!-- End Google Tag Manager -->
 
+
   <!-- Google tag (gtag.js) -->
+
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-T94PEDSLPJ"></script>
+
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
@@ -87,8 +112,12 @@
 
 
     /* =========================================================
-       PAGE BACKGROUND
+       PAGE BACKGROUND AND GENERAL LAYOUT
        ========================================================= */
+
+    * {
+      box-sizing: border-box;
+    }
 
     html {
       background-color: var(--bg);
@@ -102,6 +131,8 @@
       letter-spacing: 0.2px;
 
       margin: 10px auto;
+
+      width: calc(100% - 32px);
       max-width: 900px;
 
       color: var(--text);
@@ -150,8 +181,6 @@
     }
 
 
-
-
     /* =========================================================
        HEADER
        ========================================================= */
@@ -173,10 +202,12 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 20px;
     }
 
     .header-text {
       flex: 1;
+      min-width: 0;
     }
 
     .header-logos {
@@ -184,6 +215,7 @@
       flex-direction: column;
       gap: 10px;
       align-items: flex-end;
+      flex-shrink: 0;
     }
 
     .header-logos img {
@@ -196,11 +228,28 @@
        IMAGES
        ========================================================= */
 
+    img {
+      max-width: 100%;
+    }
+
     img.two {
       width: 40%;
+      height: auto;
       float: right;
       margin-left: 20px;
       margin-bottom: 10px;
+      border-radius: 6px;
+    }
+
+    #campanile {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    #campanile img {
+      display: block;
+      width: 100%;
+      height: auto;
       border-radius: 6px;
     }
 
@@ -216,19 +265,15 @@
     a {
       color: var(--link);
       text-decoration: none;
+      overflow-wrap: anywhere;
     }
 
     a:hover {
       text-decoration: underline;
     }
 
-    /*
-      Your existing inline grey links use #555.
-      This makes them readable in dark mode without
-      having to change all the HTML individually.
-    */
-    html.dark-mode a[style*="color: #555"] {
-      color: #bbbbbb !important;
+    .secondary-link {
+      color: var(--secondary-text);
     }
 
 
@@ -238,8 +283,10 @@
 
     .button-group {
       display: flex;
+      flex-wrap: wrap;
       gap: 10px;
       margin-top: 10px;
+      clear: both;
     }
 
     .button-group a {
@@ -281,6 +328,16 @@
 
     hr {
       margin: 40px 0 20px;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible {
+      outline: 2px solid var(--link);
+      outline-offset: 3px;
     }
 
 
@@ -349,13 +406,47 @@
 
       border-radius: 0 6px 6px 6px;
 
+      overflow-wrap: anywhere;
+
       transition:
         background-color 0.25s ease,
         border-color 0.25s ease;
     }
 
     .tab-content.active {
-      display: block;
+      display: flow-root;
+    }
+
+
+    /* =========================================================
+       DARK MODE BUTTON
+       ========================================================= */
+
+    #theme-toggle {
+      margin-left: auto;
+
+      padding: 8px 12px;
+
+      border: 1px solid transparent;
+      border-radius: 4px 4px 0 0;
+
+      background: transparent;
+      color: var(--secondary-text);
+
+      cursor: pointer;
+
+      font-size: 15px;
+      line-height: 1;
+
+      transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+    }
+
+    #theme-toggle:hover {
+      background-color: var(--button-hover);
+      color: var(--text);
     }
 
 
@@ -374,59 +465,265 @@
 
       z-index: -1;
 
+      pointer-events: none;
+
       opacity: var(--mesh-opacity);
 
       transition: opacity 0.25s ease;
     }
 
-    #theme-toggle {
-  margin-left: auto;
 
-  padding: 8px 12px;
+    /* =========================================================
+       TABLETS AND SMALL LAPTOPS
+       ========================================================= */
 
-  border: 1px solid transparent;
-  border-radius: 4px 4px 0 0;
+    @media screen and (max-width: 800px) {
 
-  background: transparent;
-  color: var(--secondary-text);
+      .tab-buttons button {
+        padding: 8px 10px;
+      }
 
-  cursor: pointer;
+      .header-box {
+        padding: 10px 20px;
+      }
 
-  font-size: 15px;
-  line-height: 1;
+      .header-logos img {
+        height: 65px;
+      }
 
-  transition:
-    background-color 0.2s ease,
-    color 0.2s ease,
-    border-color 0.2s ease;
-}
+      h1 {
+        font-size: 25px;
+      }
 
-#theme-toggle:hover {
-  background-color: var(--button-hover);
-  color: var(--text);
-}
+    }
 
+
+    /* =========================================================
+       MOBILE DEVICES
+       ========================================================= */
+
+    @media screen and (max-width: 600px) {
+
+      body {
+        width: calc(100% - 24px);
+        margin: 12px auto;
+        font-size: 16px;
+        line-height: 1.65;
+        letter-spacing: 0.1px;
+      }
+
+
+      /* HEADER */
+
+      .header-box {
+        padding: 16px;
+        margin-top: 0;
+        margin-bottom: 20px;
+      }
+
+      .header-flex {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+      }
+
+      .header-text {
+        width: 100%;
+      }
+
+      h1 {
+        font-size: 24px;
+        line-height: 1.4;
+        margin: 5px 0 10px;
+      }
+
+      .title-comma {
+        display: none;
+      }
+
+      .job-title {
+        display: block;
+        font-size: 16px;
+        font-weight: 300;
+        letter-spacing: 0.5px;
+        margin-top: 4px;
+        color: var(--secondary-text);
+      }
+
+      h2 {
+        font-size: 15px;
+        line-height: 1.5;
+        letter-spacing: 0.3px;
+        margin: 12px 0;
+      }
+
+      h4 {
+        font-size: 11px;
+        letter-spacing: 0.5px;
+        line-height: 1.6;
+      }
+
+      .header-text h4 {
+        margin-bottom: 4px;
+      }
+
+      .header-logos {
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        width: 100%;
+      }
+
+      .header-logos img {
+        height: 50px;
+        width: auto;
+        max-width: 40%;
+        object-fit: contain;
+      }
+
+
+      /* NAVIGATION */
+
+      .tab-buttons {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 6px;
+
+        border-bottom: none;
+        margin-bottom: 10px;
+      }
+
+      .tab-buttons button {
+        padding: 10px 6px;
+        min-height: 44px;
+
+        font-size: 13px;
+
+        border: 1px solid var(--border);
+        border-radius: 4px;
+
+        background: var(--panel);
+      }
+
+      .tab-buttons button.active {
+        border: 1px solid var(--secondary-text);
+        background: var(--button);
+      }
+
+      #theme-toggle {
+        grid-column: 1 / -1;
+
+        margin-left: 0;
+        min-height: 44px;
+
+        border: 1px solid var(--border);
+        border-radius: 4px;
+
+        background: var(--panel);
+
+        font-size: 13px;
+      }
+
+
+      /* CONTENT */
+
+      .tab-content {
+        padding: 15px;
+        border-radius: 6px;
+      }
+
+      .tab-content p:first-child {
+        margin-top: 0;
+      }
+
+      .tab-content li {
+        margin-bottom: 12px;
+      }
+
+      .tab-content small {
+        font-size: 0.9em;
+      }
+
+      ul {
+        padding-left: 1.1em;
+      }
+
+
+      /* IMAGES */
+
+      img.two {
+        float: none;
+        display: block;
+
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+
+        margin: 10px auto 20px;
+      }
+
+      #campanile img {
+        max-width: 100%;
+        margin: 0 auto;
+      }
+
+
+      /* CONTACT AND INTEREST BUTTONS */
+
+      .button-group {
+        display: flex;
+        flex-wrap: wrap;
+
+        gap: 8px;
+        margin-top: 20px;
+      }
+
+      .button-group a {
+        flex: 1 1 120px;
+
+        min-height: 44px;
+        font-size: 12px;
+        padding: 8px;
+      }
+
+
+      /* BACKGROUND */
+
+      #mesh {
+        opacity: calc(var(--mesh-opacity) * 0.6);
+      }
+
+    }
+
+
+    /* =========================================================
+       REDUCED MOTION ACCESSIBILITY
+       ========================================================= */
+
+    @media (prefers-reduced-motion: reduce) {
+
+      *,
+      *::before,
+      *::after {
+        transition: none !important;
+      }
+
+      #mesh {
+        display: none;
+      }
+
+    }
 
 
   </style>
+
 </head>
 
 
 <body>
 
-  <canvas id="mesh"></canvas>
-
-
-  <!-- =======================================================
-       DARK MODE BUTTON
-       ======================================================= -->
-
-  <!-- <button
-    id="theme-toggle"
-    aria-label="Toggle dark mode"
-    title="Toggle dark mode">
-    ☾
-  </button> -->
+  <canvas id="mesh" aria-hidden="true"></canvas>
 
 
   <!-- Google Tag Manager (noscript) -->
@@ -452,21 +749,12 @@
     <div class="header-text">
 
       <h1>
-        <b>James McAllister</b>, Postdoctoral Researcher
+        <b>James McAllister</b><span class="title-comma">, </span><span class="job-title">Postdoctoral Researcher</span>
       </h1>
 
       <h2>
         <b><i>Trinity College Dublin & Oxford University</i></b>
       </h2>
-
-      <!--
-      <h4>
-        <b><i>
-          Institute of Mathematics & its Applications and
-          Society for Industrial & Applied Mathematics
-        </i></b>
-      </h4>
-      -->
 
       <h4>
         Theoretical Neuroscience, Applied Mathematics, Machine Learning
@@ -490,147 +778,153 @@
   </div>
 
 
+  <!-- =======================================================
+       NAVIGATION
+       ======================================================= -->
+
   <div class="tab-buttons">
 
     <button
       class="tab-btn"
+      aria-controls="about"
+      aria-expanded="false"
       onclick="openTab(event, 'about')">
       About Me
     </button>
 
     <button
       class="tab-btn"
+      aria-controls="research"
+      aria-expanded="false"
       onclick="openTab(event, 'research')">
       Research
     </button>
 
     <button
       class="tab-btn"
+      aria-controls="talks"
+      aria-expanded="false"
       onclick="openTab(event, 'talks')">
       Talks & Outreach
     </button>
 
     <button
       class="tab-btn"
+      aria-controls="teaching"
+      aria-expanded="false"
       onclick="openTab(event, 'teaching')">
       Teaching
     </button>
 
     <button
-    id="theme-toggle"
-    aria-label="Toggle dark mode"
-    title="Switch to dark mode">
-    Switch ☾
-  </button>
+      id="theme-toggle"
+      aria-label="Switch to dark mode"
+      title="Switch to dark mode">
+      Switch ☾
+    </button>
 
   </div>
-
-
-<div id="about" class="tab-content">
-
-
-    <img
-    class="two"
-    src="images/20181106124252_IMG_1100__01.jpg"
-    alt="Photo of James McAllister">
-
-
-  I am a postdoctoral researcher in theoretical and computational neuroscience in Trinity College Dublin and Oxford University with Dr
-  <a
-    href="https://canngroup.github.io/cann-website/"
-    style="color: #555; text-decoration: none;">
-    Seán Froudist-Walsh.
-  </a>
-
-  <br><br>
-
-
-  I completed my PhD under the supervision of Dr
-  <a
-    href="https://odonnellgroup.github.io/"
-    style="color: #555; text-decoration: none;">
-    Cian O'Donnell,
-  </a>
-  in the <i>Intelligent Systems Research Centre,</i> Ulster University,
-  and was visiting PhD Researcher at the University of Bristol, under Dr
-  <a
-    href="https://conorhoughton.github.io/"
-    style="color: #555; text-decoration: none;">
-    Conor Houghton
-  </a>
-  (School of Engineering Mathematics and Technology).
-
-
-  <!--
-  I previously did my undergraduate (MA Dubl) in Mathematics at
-  Trinity College Dublin, a PGCE (Mathematics) and a Masters of
-  Research (MRes) at Queen's University Belfast.
-  -->
-
-
-  <br>
-
-
-  I studied Mathematics (MA Dubl) as a
-  <a
-    href="https://www.thenaughtonfoundation.com/scholars/2014"
-    style="color: #555; text-decoration: none;">
-    Naughton Scholar
-  </a>
-  at Trinity College Dublin, and obtained a PGCE (Mathematics) and MRes from Queen's University Belfast.
-
-
-  <br>
-
-
-  <img
-    class="two"
-    src="images/tcd_oxford.png"
-    alt="Photos of Trinity College Dublin and Oxford University">
-
-
-  <br>
-
-
-  I am an active member of the <i>Institute of Mathematics & its Applications</i> (IMA) as Treasurer of the
-  <a
-    href="https://ima.org.uk/community/branches/irish.html"
-    style="color: #555; text-decoration: none;">
-    Irish branch,
-  </a>
-  and a member of the <i>Society for Industrial & Applied Mathematics</i> (SIAM), and <i>Neuroscience Ireland</i> (NSI).
 
 
   <!-- =======================================================
-       BUTTONS
+       ABOUT ME
        ======================================================= -->
 
-  <div class="button-group">
+  <div id="about" class="tab-content">
 
-    <a href="mailto:jamcalli@tcd.ie">
-      Email
+    <img
+      class="two"
+      src="images/20181106124252_IMG_1100__01.jpg"
+      alt="Photo of James McAllister">
+
+
+    I am a postdoctoral researcher in theoretical and computational neuroscience in Trinity College Dublin and Oxford University with Dr
+    <a
+      href="https://canngroup.github.io/cann-website/"
+      class="secondary-link">
+      Seán Froudist-Walsh.
     </a>
 
-    <a href="https://www.linkedin.com/in/james-mcallister-80a5bb136/">
-      LinkedIn Profile
-    </a>
+    <br><br>
 
-    <a href="docs/CV.pdf">
-      Curriculum Vitae
-    </a>
 
-    <a href="coffee.html">
-      Coffee Interests
+    I completed my PhD under the supervision of Dr
+    <a
+      href="https://odonnellgroup.github.io/"
+      class="secondary-link">
+      Cian O'Donnell,
     </a>
+    in the <i>Intelligent Systems Research Centre,</i> Ulster University,
+    and was visiting PhD Researcher at the University of Bristol, under Dr
+    <a
+      href="https://conorhoughton.github.io/"
+      class="secondary-link">
+      Conor Houghton
+    </a>
+    (School of Engineering Mathematics and Technology).
 
-    <a href="pizza_chaos_cutter.html">
-      Pizza Chaos Cutter
+
+    <br>
+
+
+    I studied Mathematics (MA Dubl) as a
+    <a
+      href="https://www.thenaughtonfoundation.com/scholars/2014"
+      class="secondary-link">
+      Naughton Scholar
     </a>
+    at Trinity College Dublin, and obtained a PGCE (Mathematics) and MRes from Queen's University Belfast.
+
+
+    <br>
+
+
+    <img
+      class="two"
+      src="images/tcd_oxford.png"
+      alt="Photos of Trinity College Dublin and Oxford University"
+      loading="lazy">
+
+
+    <br>
+
+
+    I am an active member of the <i>Institute of Mathematics & its Applications</i> (IMA) as Treasurer of the
+    <a
+      href="https://ima.org.uk/community/branches/irish.html"
+      class="secondary-link">
+      Irish branch,
+    </a>
+    and a member of the <i>Society for Industrial & Applied Mathematics</i> (SIAM), and <i>Neuroscience Ireland</i> (NSI).
+
+
+    <!-- BUTTONS -->
+
+    <div class="button-group">
+
+      <a href="mailto:jamcalli@tcd.ie">
+        Email
+      </a>
+
+      <a href="https://www.linkedin.com/in/james-mcallister-80a5bb136/">
+        LinkedIn Profile
+      </a>
+
+      <a href="docs/CV.pdf">
+        Curriculum Vitae
+      </a>
+
+      <a href="coffee.html">
+        Coffee Interests
+      </a>
+
+      <a href="pizza_chaos_cutter.html">
+        Pizza Chaos Cutter
+      </a>
+
+    </div>
 
   </div>
-
-
-</div>
 
 
   <!-- =======================================================
@@ -641,15 +935,16 @@
 
     <p>
 
-I am broadly interested in recurrent neural networks (RNNs) and neural dynamics. I study their mathematical foundations, theoretical properties, and use as models of neural circuits in the brain. I approach these questions using tools from dynamical systems theory, complex systems theory, topology, and machine learning.
+      I am broadly interested in recurrent neural networks (RNNs) and neural dynamics. I study their mathematical foundations, theoretical properties, and use as models of neural circuits in the brain. I approach these questions using tools from dynamical systems theory, complex systems theory, topology, and machine learning.
 
-<br><br>
+      <br><br>
 
-In my current postdoctoral research, I study how recurrent networks in the prefrontal cortex across species support sequence working memory and planning, with a particular focus on the neural mechanisms underlying hierarchical and abstract cognition. This relates to the question of how changing the prefrontal cortex enables higher and more complex cognitive capacity.
+      In my current postdoctoral research, I study how recurrent networks in the prefrontal cortex across species support sequence working memory and planning, with a particular focus on the neural mechanisms underlying hierarchical and abstract cognition. This relates to the question of how changing the prefrontal cortex enables higher and more complex cognitive capacity.
 
-<br><br>
+      <br><br>
 
-During my PhD, I studied a particular class of RNNs known as reservoirs or Echo State Networks, investigating how their structure and dynamics shape their computational capabilities. I am also interested in mathematical modelling and analysis of synaptic, neuronal, and network dynamics, particularly in the context of development, maturation, and computation.
+      During my PhD, I studied a particular class of RNNs known as reservoirs or Echo State Networks, investigating how their structure and dynamics shape their computational capabilities. I am also interested in mathematical modelling and analysis of synaptic, neuronal, and network dynamics, particularly in the context of development, maturation, and computation.
+
     </p>
 
 
@@ -678,7 +973,6 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
         2026 (in preparation)
       </li>
 
-      
 
       <li>
         <strong>J McAllister</strong>, CJ Houghton, J Wade, C O'Donnell,
@@ -823,7 +1117,7 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
 
 
   <!-- =======================================================
-       TALKS
+       TALKS & OUTREACH
        ======================================================= -->
 
   <div id="talks" class="tab-content">
@@ -835,22 +1129,23 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
       <li>
         <small>
           <b>
-              Talk, <a href="https://canngroup.github.io/cann-website/ddm.html">Dublin Decision Making meeting,</a>
+            Talk, <a href="https://canngroup.github.io/cann-website/ddm.html">Dublin Decision Making meeting,</a>
           </b>
           Trinity College Dublin, December 2026
         </small>
       </li>
 
+
       <li>
         <small>
           <b>
-              Lightning Talk, <a href="https://john-s-butler-dit.github.io/all-island-compneuro-symposium/">All-Ireland Computational Neuroscience Symposium,</a>
+            Lightning Talk, <a href="https://john-s-butler-dit.github.io/all-island-compneuro-symposium/">All-Ireland Computational Neuroscience Symposium,</a>
           </b>
           TU Dublin, August 2026
         </small>
       </li>
-      
-      
+
+
       <li>
         <small>
           <b>University of Oxford,</b>
@@ -983,8 +1278,19 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
 
 
     <h4><u>Outreach:</u></h4>
+  
 
     <ul>
+
+<li>
+  <small>
+    <b>Organising NeuroAI Seminar Series 2027,</b>
+    Trinity College Dublin,
+    <a href="docs/NeuroAI-at-Trinity-2027.png">
+      link
+    </a>
+  </small>
+</li>
 
       <li>
         <small>
@@ -995,6 +1301,7 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
           </a>
         </small>
       </li>
+
 
       <li>
         <small>
@@ -1051,20 +1358,30 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
 
   <div id="teaching" class="tab-content">
 
+    I am Associate Fellow of the Higher Education Academy (AFHEA).
 
-    I am Associate Fellow of the Higher Education Academy (AFHEA). 
     <br>
+
     I have significant experience in teaching, lecturing, and leading tutorials.
+
+
+    <p>This year:</p>
+
     <ul>
 
-      This year:
       <li>
-        <b>CSU12002</b> - Mathematics II, see <a href="https://teaching.scss.tcd.ie/module/csu12002-mathematics-ii/">this page</a>
+        <b>CSU12002</b> - Mathematics II, see
+        <a href="https://teaching.scss.tcd.ie/module/csu12002-mathematics-ii/">
+          this page
+        </a>
       </li>
 
-<br>
+    </ul>
 
-      Past teaching:
+
+    <p>Past teaching:</p>
+
+    <ul>
 
       <li>
         <b>COM121</b> - Mathematics for Computer Science
@@ -1087,8 +1404,16 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
   </div>
 
 
-  <div id="campanile" style="text-align: center; margin-top: 10px;">
-    <img class="two" src="images/tcd_bg.jpeg" alt="Trinity College Campanile" style="width: 100%;" >
+  <!-- =======================================================
+       DEFAULT LANDING IMAGE
+       ======================================================= -->
+
+  <div id="campanile">
+
+    <img
+      src="images/tcd_bg.jpeg"
+      alt="Trinity College Campanile">
+
   </div>
 
 
@@ -1123,6 +1448,7 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
         .querySelectorAll(".tab-btn")
         .forEach(btn => {
           btn.classList.remove("active");
+          btn.setAttribute("aria-expanded", "false");
         });
 
 
@@ -1134,9 +1460,12 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
 
         evt.currentTarget.classList.add("active");
 
+        evt.currentTarget.setAttribute("aria-expanded", "true");
+
       }
 
-      // Hide the campanile while any tab is open; show it when none are
+
+      // Hide the campanile while any tab is open
 
       const anyOpen =
         document.querySelector(".tab-content.active") !== null;
@@ -1154,7 +1483,6 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
     const themeToggle =
       document.getElementById("theme-toggle");
 
-
     const html =
       document.documentElement;
 
@@ -1164,10 +1492,7 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
       html.classList.toggle("dark-mode", dark);
 
 
-      /*
-       * Moon = currently light mode.
-       * Sun  = currently dark mode.
-       */
+      // Update the button text
 
       themeToggle.textContent =
         dark ? "Switch ☀" : "Switch ☾";
@@ -1189,20 +1514,23 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
       );
 
 
-      /*
-       * Remember the user's preference.
-       */
+      // Remember the user's preference
 
-      localStorage.setItem(
-        "darkMode",
-        dark ? "true" : "false"
-      );
+      try {
+
+        localStorage.setItem(
+          "darkMode",
+          dark ? "true" : "false"
+        );
+
+      } catch (error) {
+
+        // Theme switching still works if storage is unavailable.
+
+      }
 
 
-      /*
-       * Update browser / mobile browser
-       * theme colour.
-       */
+      // Update the mobile browser theme colour
 
       document
         .querySelector('meta[name="theme-color"]')
@@ -1214,12 +1542,19 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
     }
 
 
-    /*
-     * Load saved preference.
-     */
+    // Load saved preference
 
-    const savedTheme =
-      localStorage.getItem("darkMode");
+    let savedTheme = null;
+
+    try {
+
+      savedTheme = localStorage.getItem("darkMode");
+
+    } catch (error) {
+
+      // Use light mode if storage is unavailable.
+
+    }
 
 
     if (savedTheme === "true") {
@@ -1233,9 +1568,7 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
     }
 
 
-    /*
-     * Toggle when clicked.
-     */
+    // Toggle when clicked
 
     themeToggle.addEventListener(
       "click",
@@ -1260,22 +1593,41 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
     const ctx =
       canvas.getContext("2d");
 
+    const reducedMotion =
+      window.matchMedia("(prefers-reduced-motion: reduce)");
 
     let w, h, points;
+
+    let animationId = null;
 
 
     function resize() {
 
-      w = canvas.width =
-        window.innerWidth;
+      w = window.innerWidth;
 
-      h = canvas.height =
-        window.innerHeight;
+      h = window.innerHeight;
+
+
+      // Account for high-resolution phone and Retina displays.
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+
+      canvas.width = Math.round(w * dpr);
+
+      canvas.height = Math.round(h * dpr);
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+
+      // Fewer nodes on mobile to reduce computational cost.
+
+      const numberOfPoints =
+        w <= 600 ? 35 : 80;
 
 
       points =
         Array.from(
-          { length: 80 },
+          { length: numberOfPoints },
           () => ({
 
             x: Math.random() * w,
@@ -1312,9 +1664,7 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
       );
 
 
-      /*
-       * Move points.
-       */
+      // Move points
 
       points.forEach(p => {
 
@@ -1322,94 +1672,69 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
         p.y += p.vy;
 
 
-        if (
-          p.x < 0 ||
-          p.x > w
-        ) {
+        if (p.x < 0 || p.x > w) {
+
           p.vx *= -1;
+
+          p.x = Math.max(0, Math.min(w, p.x));
+
         }
 
 
-        if (
-          p.y < 0 ||
-          p.y > h
-        ) {
+        if (p.y < 0 || p.y > h) {
+
           p.vy *= -1;
+
+          p.y = Math.max(0, Math.min(h, p.y));
+
         }
 
       });
 
 
-      /*
-       * Draw edges.
-       */
+      // Set the edge colour once per frame
 
-      for (
-        let i = 0;
-        i < points.length;
-        i++
-      ) {
+      ctx.strokeStyle =
+        html.classList.contains("dark-mode")
+          ? "rgba(255,255,255,0.4)"
+          : "rgba(0,0,0,0.15)";
 
-        for (
-          let j = i + 1;
-          j < points.length;
-          j++
-        ) {
+
+      // Draw edges
+
+      const connectionDistance = 120;
+
+      const distanceSquared =
+        connectionDistance * connectionDistance;
+
+
+      ctx.beginPath();
+
+
+      for (let i = 0; i < points.length; i++) {
+
+        for (let j = i + 1; j < points.length; j++) {
 
           const dx =
-            points[i].x -
-            points[j].x;
+            points[i].x - points[j].x;
 
           const dy =
-            points[i].y -
-            points[j].y;
-
-          const d =
-            Math.sqrt(
-              dx * dx +
-              dy * dy
-            );
+            points[i].y - points[j].y;
 
 
-          if (d < 120) {
+          // Avoid calculating unnecessary square roots.
 
-            ctx.beginPath();
-
+          if (dx * dx + dy * dy < distanceSquared) {
 
             ctx.moveTo(
               points[i].x,
               points[i].y
             );
 
-
             ctx.lineTo(
               points[j].x,
               points[j].y
             );
-
-
-            /*
-             * Slightly lighter mesh in dark mode.
-             */
-
-            if (
-              html.classList.contains(
-                "dark-mode"
-              )
-            ) {
-
-              ctx.strokeStyle =
-                "rgba(255,255,255,0.4)";
-
-            } else {
-
-              ctx.strokeStyle =
-                "rgba(0,0,0,0.15)";
-
-            }
-
-
-            ctx.stroke();
 
           }
 
@@ -1418,15 +1743,93 @@ During my PhD, I studied a particular class of RNNs known as reservoirs or Echo 
       }
 
 
-      requestAnimationFrame(step);
+      ctx.stroke();
+
+
+      animationId = requestAnimationFrame(step);
 
     }
 
 
-    step();
+    /* =======================================================
+       ANIMATION PERFORMANCE AND ACCESSIBILITY
+       ======================================================= */
+
+    function startAnimation() {
+
+      if (
+        animationId === null &&
+        !reducedMotion.matches &&
+        !document.hidden
+      ) {
+
+        animationId = requestAnimationFrame(step);
+
+      }
+
+    }
+
+
+    function stopAnimation() {
+
+      if (animationId !== null) {
+
+        cancelAnimationFrame(animationId);
+
+        animationId = null;
+
+      }
+
+    }
+
+
+    // Pause the animation when the browser tab is hidden.
+
+    document.addEventListener(
+      "visibilitychange",
+      () => {
+
+        if (document.hidden) {
+
+          stopAnimation();
+
+        } else {
+
+          startAnimation();
+
+        }
+
+      }
+    );
+
+
+    // Respect the user's reduced-motion preference.
+
+    reducedMotion.addEventListener(
+      "change",
+      () => {
+
+        if (reducedMotion.matches) {
+
+          stopAnimation();
+
+          ctx.clearRect(0, 0, w, h);
+
+        } else {
+
+          startAnimation();
+
+        }
+
+      }
+    );
+
+
+    startAnimation();
 
 
   </script>
 
 </body>
+
 </html>
